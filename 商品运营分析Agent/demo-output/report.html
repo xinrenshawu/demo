@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冬季通勤装备周 · 商品运营风险报告</title><style>
+:root{color-scheme:light;--ink:#1e2d2b;--muted:#546560;--paper:#f4f6f3;--line:#dce4de;
+--white:#fff;--green:#1d5548;--rust:#912f1f;--amber:#875013;--violet:#535286}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:36px 24px 58px}
+header{padding:28px 0 19px;border-bottom:1px solid var(--line);margin-bottom:21px}
+h1{font-size:clamp(24px,4vw,38px);line-height:1.2;margin:0 0 12px;letter-spacing:-.035em}
+h2{font-size:19px;margin:0 0 12px}
+p{margin:6px 0}.quiet{color:var(--muted)}
+.meta{display:flex;gap:8px 23px;flex-wrap:wrap;color:var(--muted)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.metric,section.content{background:white;border:1px solid var(--line);border-radius:13px;padding:17px}
+.metric strong{display:block;font-size:27px;line-height:1.25}
+.metric.high strong,.risk-high{color:var(--rust)}.metric.medium strong,.risk-medium{color:var(--amber)}
+.metric.review strong,.risk-review{color:var(--violet)}
+section.content{margin-bottom:16px;padding:19px}
+.risk-list{display:grid;gap:10px}
+.risk{border:1px solid var(--line);border-radius:9px;padding:11px 13px}
+.risk strong{font-size:15px}.risk small{display:inline-block;margin-right:9px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+.refs{font-size:13px;display:flex;gap:8px 12px;flex-wrap:wrap}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}td:first-child{white-space:nowrap}
+.trace{margin:0;padding-left:24px}.trace li+li{margin-top:9px}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;color:var(--green)}details:target{background:#eef5ef}
+blockquote{margin:7px 0;padding:7px 12px;border-left:3px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;background:#f7faf7}
+@media(max-width:640px){main{padding:20px 13px}.metrics{grid-template-columns:1fr 1fr;gap:8px}}
+</style></head><body><main>
+<header><h1>冬季通勤装备周 · 上线风险检查</h1>
+<div class="meta"><span>分析日期　2030-12-11</span>
+<span>上线日期　2030-12-13</span>
+<span>分析目标　核对活动上线前的商品运营风险</span>
+<span>离线规则规划</span></div>
+<p class="quiet">资料　供货备注.txt、商品台账.csv、活动方案.md</p></header>
+<div class="metrics"><div class="metric "><strong>4</strong><span>活动 SKU</span></div><div class="metric high"><strong>3</strong><span>高风险</span></div><div class="metric medium"><strong>1</strong><span>中风险</span></div><div class="metric review"><strong>2</strong><span>待核实</span></div></div>
+<section class="content"><h2>风险与依据</h2><div class="risk-list"><article class="risk"><small class="risk-high">高</small><strong>SKU-G101　活动价低于单位成本</strong><p>活动价 69.00 元，单位成本 72.00 元，单件差额 3.00 元。</p><div class="refs"><a href="#evidence-3">活动方案.md#L8</a> <a href="#evidence-7">商品台账.csv#L2</a></div></article><article class="risk"><small class="risk-high">高</small><strong>SKU-G101　活动备货缺口</strong><p>目标销量 90 件，可售库存 45 件，已计入上线前补货 0 件，按当前已核实资料还差 45 件。</p><div class="refs"><a href="#evidence-3">活动方案.md#L8</a> <a href="#evidence-7">商品台账.csv#L2</a> <a href="#evidence-11">供货备注.txt#L2</a> <a href="#evidence-2">活动方案.md#L4</a></div></article><article class="risk"><small class="risk-high">高</small><strong>SKU-G104　活动备货缺口</strong><p>目标销量 65 件，可售库存 30 件，已计入上线前补货 0 件，按当前已核实资料还差 35 件。</p><div class="refs"><a href="#evidence-6">活动方案.md#L11</a> <a href="#evidence-10">商品台账.csv#L5</a> <a href="#evidence-13">供货备注.txt#L4</a> <a href="#evidence-14">供货备注.txt#L5</a> <a href="#evidence-2">活动方案.md#L4</a></div></article><article class="risk"><small class="risk-medium">中</small><strong>SKU-G101　补货与上线时间冲突</strong><p>备注到货日为 2030-12-14，活动上线日为 2030-12-13，上线前可用量待确认。</p><div class="refs"><a href="#evidence-11">供货备注.txt#L2</a> <a href="#evidence-2">活动方案.md#L4</a></div></article><article class="risk"><small class="risk-review">待核实</small><strong>SKU-G103　关键字段缺失</strong><p>缺少单位成本。</p><div class="refs"><a href="#evidence-5">活动方案.md#L10</a> <a href="#evidence-9">商品台账.csv#L4</a></div></article><article class="risk"><small class="risk-review">待核实</small><strong>SKU-G104　补货口径冲突</strong><p>同一 SKU 的到货日期、数量或确认状态不一致，暂未计入补货。</p><div class="refs"><a href="#evidence-13">供货备注.txt#L4</a> <a href="#evidence-14">供货备注.txt#L5</a></div></article></div></section>
+<section class="content"><h2>待办清单</h2><div class="table-wrap"><table><thead><tr><th>关联风险</th><th>SKU</th><th>处理动作</th><th>负责人</th><th>建议截止</th></tr></thead><tbody><tr><td>R01</td><td>SKU-G101</td><td>复核活动价与单位成本，确认是否调整活动价。</td><td>品类运营</td><td>2030-12-12</td></tr><tr><td>R02</td><td>SKU-G101</td><td>确认是否调拨或补货，必要时调整目标销量。</td><td>供应链</td><td>2030-12-12</td></tr><tr><td>R03</td><td>SKU-G104</td><td>确认是否调拨或补货，必要时调整目标销量。</td><td>供应链</td><td>2030-12-12</td></tr><tr><td>R04</td><td>SKU-G101</td><td>核实能否提前到货或调整上线时间。</td><td>供应链</td><td>2030-12-12</td></tr><tr><td>R05</td><td>SKU-G103</td><td>从商品台账和活动方案补齐缺失字段。</td><td>商品资料岗</td><td>2030-12-12</td></tr><tr><td>R06</td><td>SKU-G104</td><td>向供应链确认实际批次和可在上线前到货的数量。</td><td>供应链</td><td>2030-12-12</td></tr></tbody></table></div></section>
+<section class="content"><h2>SKU 核对明细</h2><div class="table-wrap"><table><thead><tr><th>SKU</th><th>商品</th><th>活动价</th><th>单位成本</th><th>目标销量</th><th>可售库存</th><th>计入补货</th></tr></thead><tbody><tr><td>SKU-G101</td><td>折叠通勤包</td><td>69.00</td><td>72.00</td><td>90</td><td>45</td><td>0</td></tr><tr><td>SKU-G102</td><td>便携保温壶</td><td>59.00</td><td>35.00</td><td>75</td><td>32</td><td>50</td></tr><tr><td>SKU-G103</td><td>收纳套装</td><td>39.00</td><td>待核实</td><td>70</td><td>150</td><td>0</td></tr><tr><td>SKU-G104</td><td>轻便收纳袋</td><td>55.00</td><td>28.00</td><td>65</td><td>30</td><td>0</td></tr></tbody></table></div></section>
+<section class="content"><h2>工具调用记录</h2><ol class="trace"><li><strong>活动方案解析</strong>　<span class="quiet">本地规划 · 完成</span><div>先读取与当前分析目标最相关的资料。 </div></li><li><strong>SKU 台账读取</strong>　<span class="quiet">本地规划 · 完成</span><div>活动销量已提取，需要读取库存和成本做核对。 </div></li><li><strong>供货备注解析</strong>　<span class="quiet">本地规划 · 完成</span><div>补齐其余资料，再执行风险检查。 </div></li><li><strong>风险核对</strong>　<span class="quiet">执行条件 · 完成</span><div>资料处理结束，根据已核实的字段逐条检查风险。 </div></li></ol></section>
+<section class="content"><h2>原始资料片段</h2><details id="evidence-1"><summary>活动方案.md#L3</summary><blockquote>活动名称：冬季通勤装备周</blockquote></details><details id="evidence-2"><summary>活动方案.md#L4</summary><blockquote>上线日期：2030-12-13</blockquote></details><details id="evidence-3"><summary>活动方案.md#L8</summary><blockquote>- SKU-G101 活动价 69.00 元，目标销量 90 件。</blockquote></details><details id="evidence-4"><summary>活动方案.md#L9</summary><blockquote>- SKU-G102 活动价 59.00 元，目标销量 75 件。</blockquote></details><details id="evidence-5"><summary>活动方案.md#L10</summary><blockquote>- SKU-G103 活动价 39.00 元，目标销量 70 件。</blockquote></details><details id="evidence-6"><summary>活动方案.md#L11</summary><blockquote>- SKU-G104 活动价 55.00 元，目标销量 65 件。</blockquote></details><details id="evidence-7"><summary>商品台账.csv#L2</summary><blockquote>SKU-G101,折叠通勤包,99.00,72.00,45,品类运营</blockquote></details><details id="evidence-8"><summary>商品台账.csv#L3</summary><blockquote>SKU-G102,便携保温壶,89.00,35.00,32,品类运营</blockquote></details><details id="evidence-9"><summary>商品台账.csv#L4</summary><blockquote>SKU-G103,收纳套装,49.00,,150,商品资料岗</blockquote></details><details id="evidence-10"><summary>商品台账.csv#L5</summary><blockquote>SKU-G104,轻便收纳袋,69.00,28.00,30,商品资料岗</blockquote></details><details id="evidence-11"><summary>供货备注.txt#L2</summary><blockquote>SKU-G101 已确认到货 2030-12-14，补货 80 件。</blockquote></details><details id="evidence-12"><summary>供货备注.txt#L3</summary><blockquote>SKU-G102 已确认到货 2030-12-12，补货 50 件。</blockquote></details><details id="evidence-13"><summary>供货备注.txt#L4</summary><blockquote>SKU-G104 已确认到货 2030-12-12，补货 40 件。</blockquote></details><details id="evidence-14"><summary>供货备注.txt#L5</summary><blockquote>SKU-G104 已确认到货 2030-12-14，补货 40 件。</blockquote></details></section>
+</main><script>function reveal(){const t=document.getElementById(location.hash.slice(1));if(t&&t.tagName==="DETAILS")t.open=true}
+window.addEventListener("hashchange",reveal);reveal();</script></body></html>

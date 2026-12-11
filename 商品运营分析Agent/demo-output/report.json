@@ -1,0 +1,359 @@
+{
+  "campaign": {
+    "name": "冬季通勤装备周",
+    "launch_date": "2030-12-13"
+  },
+  "summary": {
+    "sku_count": 4,
+    "high": 3,
+    "medium": 1,
+    "needs_review": 2,
+    "data_complete": false
+  },
+  "sku_snapshot": [
+    {
+      "sku": "SKU-G101",
+      "title": "折叠通勤包",
+      "activity_price": "69.00",
+      "cost": "72.00",
+      "target_units": 90,
+      "stock_units": 45,
+      "counted_inbound_units": 0,
+      "evidence": [
+        "活动方案.md#L8",
+        "商品台账.csv#L2",
+        "供货备注.txt#L2",
+        "活动方案.md#L4"
+      ]
+    },
+    {
+      "sku": "SKU-G102",
+      "title": "便携保温壶",
+      "activity_price": "59.00",
+      "cost": "35.00",
+      "target_units": 75,
+      "stock_units": 32,
+      "counted_inbound_units": 50,
+      "evidence": [
+        "活动方案.md#L9",
+        "商品台账.csv#L3",
+        "供货备注.txt#L3",
+        "活动方案.md#L4"
+      ]
+    },
+    {
+      "sku": "SKU-G103",
+      "title": "收纳套装",
+      "activity_price": "39.00",
+      "cost": null,
+      "target_units": 70,
+      "stock_units": 150,
+      "counted_inbound_units": 0,
+      "evidence": [
+        "活动方案.md#L10",
+        "商品台账.csv#L4",
+        "活动方案.md#L4"
+      ]
+    },
+    {
+      "sku": "SKU-G104",
+      "title": "轻便收纳袋",
+      "activity_price": "55.00",
+      "cost": "28.00",
+      "target_units": 65,
+      "stock_units": 30,
+      "counted_inbound_units": 0,
+      "evidence": [
+        "活动方案.md#L11",
+        "商品台账.csv#L5",
+        "供货备注.txt#L4",
+        "供货备注.txt#L5",
+        "活动方案.md#L4"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "level": "高",
+      "code": "活动价低于单位成本",
+      "sku": "SKU-G101",
+      "detail": "活动价 69.00 元，单位成本 72.00 元，单件差额 3.00 元。",
+      "action": "复核活动价与单位成本，确认是否调整活动价。",
+      "owner": "品类运营",
+      "due": "2030-12-12",
+      "evidence": [
+        "活动方案.md#L8",
+        "商品台账.csv#L2"
+      ],
+      "id": "R01"
+    },
+    {
+      "level": "高",
+      "code": "活动备货缺口",
+      "sku": "SKU-G101",
+      "detail": "目标销量 90 件，可售库存 45 件，已计入上线前补货 0 件，按当前已核实资料还差 45 件。",
+      "action": "确认是否调拨或补货，必要时调整目标销量。",
+      "owner": "供应链",
+      "due": "2030-12-12",
+      "evidence": [
+        "活动方案.md#L8",
+        "商品台账.csv#L2",
+        "供货备注.txt#L2",
+        "活动方案.md#L4"
+      ],
+      "id": "R02"
+    },
+    {
+      "level": "高",
+      "code": "活动备货缺口",
+      "sku": "SKU-G104",
+      "detail": "目标销量 65 件，可售库存 30 件，已计入上线前补货 0 件，按当前已核实资料还差 35 件。",
+      "action": "确认是否调拨或补货，必要时调整目标销量。",
+      "owner": "供应链",
+      "due": "2030-12-12",
+      "evidence": [
+        "活动方案.md#L11",
+        "商品台账.csv#L5",
+        "供货备注.txt#L4",
+        "供货备注.txt#L5",
+        "活动方案.md#L4"
+      ],
+      "id": "R03"
+    },
+    {
+      "level": "中",
+      "code": "补货与上线时间冲突",
+      "sku": "SKU-G101",
+      "detail": "备注到货日为 2030-12-14，活动上线日为 2030-12-13，上线前可用量待确认。",
+      "action": "核实能否提前到货或调整上线时间。",
+      "owner": "供应链",
+      "due": "2030-12-12",
+      "evidence": [
+        "供货备注.txt#L2",
+        "活动方案.md#L4"
+      ],
+      "id": "R04"
+    },
+    {
+      "level": "待核实",
+      "code": "关键字段缺失",
+      "sku": "SKU-G103",
+      "detail": "缺少单位成本。",
+      "action": "从商品台账和活动方案补齐缺失字段。",
+      "owner": "商品资料岗",
+      "due": "2030-12-12",
+      "evidence": [
+        "活动方案.md#L10",
+        "商品台账.csv#L4"
+      ],
+      "id": "R05"
+    },
+    {
+      "level": "待核实",
+      "code": "补货口径冲突",
+      "sku": "SKU-G104",
+      "detail": "同一 SKU 的到货日期、数量或确认状态不一致，暂未计入补货。",
+      "action": "向供应链确认实际批次和可在上线前到货的数量。",
+      "owner": "供应链",
+      "due": "2030-12-12",
+      "evidence": [
+        "供货备注.txt#L4",
+        "供货备注.txt#L5"
+      ],
+      "id": "R06"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "risk_id": "R01",
+      "sku": "SKU-G101",
+      "action": "复核活动价与单位成本，确认是否调整活动价。",
+      "owner": "品类运营",
+      "due": "2030-12-12"
+    },
+    {
+      "id": "T02",
+      "risk_id": "R02",
+      "sku": "SKU-G101",
+      "action": "确认是否调拨或补货，必要时调整目标销量。",
+      "owner": "供应链",
+      "due": "2030-12-12"
+    },
+    {
+      "id": "T03",
+      "risk_id": "R03",
+      "sku": "SKU-G104",
+      "action": "确认是否调拨或补货，必要时调整目标销量。",
+      "owner": "供应链",
+      "due": "2030-12-12"
+    },
+    {
+      "id": "T04",
+      "risk_id": "R04",
+      "sku": "SKU-G101",
+      "action": "核实能否提前到货或调整上线时间。",
+      "owner": "供应链",
+      "due": "2030-12-12"
+    },
+    {
+      "id": "T05",
+      "risk_id": "R05",
+      "sku": "SKU-G103",
+      "action": "从商品台账和活动方案补齐缺失字段。",
+      "owner": "商品资料岗",
+      "due": "2030-12-12"
+    },
+    {
+      "id": "T06",
+      "risk_id": "R06",
+      "sku": "SKU-G104",
+      "action": "向供应链确认实际批次和可在上线前到货的数量。",
+      "owner": "供应链",
+      "due": "2030-12-12"
+    }
+  ],
+  "query": {
+    "goal": "核对活动上线前的商品运营风险",
+    "as_of": "2030-12-11"
+  },
+  "sources": [
+    "供货备注.txt",
+    "商品台账.csv",
+    "活动方案.md"
+  ],
+  "planner_mode": "离线规则规划",
+  "trace": [
+    {
+      "tool": "inspect_campaign",
+      "planner": "本地规划",
+      "status": "完成",
+      "reason": "先读取与当前分析目标最相关的资料。",
+      "records": 6,
+      "fallback": ""
+    },
+    {
+      "tool": "inspect_catalog",
+      "planner": "本地规划",
+      "status": "完成",
+      "reason": "活动销量已提取，需要读取库存和成本做核对。",
+      "records": 4,
+      "fallback": ""
+    },
+    {
+      "tool": "inspect_supply",
+      "planner": "本地规划",
+      "status": "完成",
+      "reason": "补齐其余资料，再执行风险检查。",
+      "records": 4,
+      "fallback": ""
+    },
+    {
+      "tool": "audit",
+      "planner": "执行条件",
+      "status": "完成",
+      "reason": "资料处理结束，根据已核实的字段逐条检查风险。",
+      "records": 6
+    }
+  ],
+  "evidence": {
+    "活动方案.md#L3": {
+      "id": "活动方案.md#L3",
+      "file": "活动方案.md",
+      "start_line": 3,
+      "end_line": 3,
+      "excerpt": "活动名称：冬季通勤装备周"
+    },
+    "活动方案.md#L4": {
+      "id": "活动方案.md#L4",
+      "file": "活动方案.md",
+      "start_line": 4,
+      "end_line": 4,
+      "excerpt": "上线日期：2030-12-13"
+    },
+    "活动方案.md#L8": {
+      "id": "活动方案.md#L8",
+      "file": "活动方案.md",
+      "start_line": 8,
+      "end_line": 8,
+      "excerpt": "- SKU-G101 活动价 69.00 元，目标销量 90 件。"
+    },
+    "活动方案.md#L9": {
+      "id": "活动方案.md#L9",
+      "file": "活动方案.md",
+      "start_line": 9,
+      "end_line": 9,
+      "excerpt": "- SKU-G102 活动价 59.00 元，目标销量 75 件。"
+    },
+    "活动方案.md#L10": {
+      "id": "活动方案.md#L10",
+      "file": "活动方案.md",
+      "start_line": 10,
+      "end_line": 10,
+      "excerpt": "- SKU-G103 活动价 39.00 元，目标销量 70 件。"
+    },
+    "活动方案.md#L11": {
+      "id": "活动方案.md#L11",
+      "file": "活动方案.md",
+      "start_line": 11,
+      "end_line": 11,
+      "excerpt": "- SKU-G104 活动价 55.00 元，目标销量 65 件。"
+    },
+    "商品台账.csv#L2": {
+      "id": "商品台账.csv#L2",
+      "file": "商品台账.csv",
+      "start_line": 2,
+      "end_line": 2,
+      "excerpt": "SKU-G101,折叠通勤包,99.00,72.00,45,品类运营"
+    },
+    "商品台账.csv#L3": {
+      "id": "商品台账.csv#L3",
+      "file": "商品台账.csv",
+      "start_line": 3,
+      "end_line": 3,
+      "excerpt": "SKU-G102,便携保温壶,89.00,35.00,32,品类运营"
+    },
+    "商品台账.csv#L4": {
+      "id": "商品台账.csv#L4",
+      "file": "商品台账.csv",
+      "start_line": 4,
+      "end_line": 4,
+      "excerpt": "SKU-G103,收纳套装,49.00,,150,商品资料岗"
+    },
+    "商品台账.csv#L5": {
+      "id": "商品台账.csv#L5",
+      "file": "商品台账.csv",
+      "start_line": 5,
+      "end_line": 5,
+      "excerpt": "SKU-G104,轻便收纳袋,69.00,28.00,30,商品资料岗"
+    },
+    "供货备注.txt#L2": {
+      "id": "供货备注.txt#L2",
+      "file": "供货备注.txt",
+      "start_line": 2,
+      "end_line": 2,
+      "excerpt": "SKU-G101 已确认到货 2030-12-14，补货 80 件。"
+    },
+    "供货备注.txt#L3": {
+      "id": "供货备注.txt#L3",
+      "file": "供货备注.txt",
+      "start_line": 3,
+      "end_line": 3,
+      "excerpt": "SKU-G102 已确认到货 2030-12-12，补货 50 件。"
+    },
+    "供货备注.txt#L4": {
+      "id": "供货备注.txt#L4",
+      "file": "供货备注.txt",
+      "start_line": 4,
+      "end_line": 4,
+      "excerpt": "SKU-G104 已确认到货 2030-12-12，补货 40 件。"
+    },
+    "供货备注.txt#L5": {
+      "id": "供货备注.txt#L5",
+      "file": "供货备注.txt",
+      "start_line": 5,
+      "end_line": 5,
+      "excerpt": "SKU-G104 已确认到货 2030-12-14，补货 40 件。"
+    }
+  }
+}
